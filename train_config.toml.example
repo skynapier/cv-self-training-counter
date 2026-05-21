@@ -1,0 +1,18 @@
+[label_studio]
+url = "http://localhost:8080"
+token = "<YOUR_LABEL_STUDIO_TOKEN>"
+project_id = 3
+
+[training]
+base_model = "yolov8s.pt"
+epochs_per_round = 50
+imgsz = 640
+conf_threshold = 0.25
+device = "auto"
+
+[loop]
+max_rounds = 10
+auto_accept = true
+new_images_dir = "new_data/"
+data_dir = "yolo/"
+stop_if_no_improvement = true

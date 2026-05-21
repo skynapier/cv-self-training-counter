@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Model weights / training artifacts
+*.pt
+*.pth
+*.onnx
+*.mlmodel
+*.mlpackage/
+runs/
+best.pt
+last.pt
+
+# Local training data + Label Studio assets (proprietary / personal)
+yolo/
+test_data/
+new_data/
+*.cache
+
+# Self-training config with API tokens — never commit
+train_config.toml
+
+# IDE / editor
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Claude / agent metadata
+.claude/
+CLAUDE.md
+
+# Generated outputs
+output/
+predictions/

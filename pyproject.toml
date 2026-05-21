@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "object-counter"
+version = "0.1.0"
+description = "Object detection and counting with CV auto-labeling, Label Studio integration, and YOLO self-training"
+requires-python = ">=3.10"
+dependencies = [
+    "opencv-python>=4.8",
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "requests>=2.28",
+    "ultralytics>=8.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+object-counter = "object_counter.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
